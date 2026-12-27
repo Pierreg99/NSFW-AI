@@ -1,15 +1,31 @@
-# NSFW-AI Pics from Chat
+# Pics
 
-Images generated in the conversation with Grok.
+Adult NSFW AI-generated images (Emilia & Rem, Re:Zero).
 
-The images are adult NSFW content of Emilia and Rem from Re:Zero.
-
-Due to the nature of the GitHub file upload tool (text-oriented), binary images are provided as base64-encoded files (.b64). To decode:
-
+## Decode all images
 ```bash
-base64 -d pics/image.jpg.b64 > pics/image.jpg
+for f in *.jpg.b64; do base64 -d "$f" > "${f%.b64}"; done
 ```
 
-List of images will be added as they are uploaded.
+## Image list
+- 0PXBe.jpg.b64
+- 30F9I.jpg.b64
+- APMue.jpg.b64
+- BKByY.jpg.b64
+- EMStj.jpg.b64
+- Kc0LD.jpg.b64
+- PDjTk.jpg.b64
+- PRvj1.jpg.b64
+- XlG9u.jpg.b64
+- ZrIJ5.jpg.b64
+- ZzR9t.jpg.b64
+- enfiu.jpg.b64
+- g3jVU.jpg.b64
+- iOUWW.jpg.b64
+- j6TZK.jpg.b64
+- ujCRU.jpg.b64
+- wTDM7.jpg.b64
+- ySzLg.jpg.b64
+- ygQ7V.jpg.b64
 
-Generated on 2026-12-27.
+Generated 2026-12-27 via Grok Imagine.
